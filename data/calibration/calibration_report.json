@@ -1,0 +1,331 @@
+{
+  "opencv_rms_px": 0.33604368135315726,
+  "mean_reprojection_error_px": 0.33604375674794595,
+  "per_view_errors_px": [
+    0.2741194593905657,
+    0.2241392882599342,
+    0.23842210063622424,
+    0.24204502513764578,
+    0.33056357603341247,
+    0.29275274373934246,
+    0.18950434135641395,
+    0.18663914174725166,
+    0.18832068797034446,
+    0.21265136184607014,
+    0.2847425510380222,
+    0.23007272067666942,
+    0.23684866598749382,
+    0.22012681797185232,
+    0.2723283741422333,
+    0.445079887163443,
+    0.37334594059418696,
+    0.24440010522752026,
+    0.5413296461955268,
+    0.20809235646440574,
+    0.2511520167076536,
+    0.44186994470657354,
+    0.26939346216566595,
+    0.3068027043748733,
+    0.2380233288662048,
+    0.24966747551458043,
+    0.3188834954800482,
+    0.30755889959421157,
+    0.24040907150387325,
+    0.5996803688488251,
+    0.44896601232507355,
+    0.35039111055394573,
+    0.4778743206959135,
+    0.36793207193158006,
+    0.3674691633346368,
+    0.5408652029545842,
+    0.4590652459939089,
+    0.4558278988205592,
+    0.2975549670886549,
+    0.4361509727426174,
+    0.2767367128151681,
+    0.3582870168392021,
+    0.2160847122598039
+  ],
+  "K": [
+    [
+      346.5151519440968,
+      0.0,
+      379.00650470002205
+    ],
+    [
+      0.0,
+      345.5326166754606,
+      244.54904376788772
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist": [
+    -0.13088222966044044,
+    0.02073226561416104,
+    -0.004149075793950031,
+    -0.002958251641573721,
+    -0.0021130712491986715
+  ],
+  "img_size": [
+    640,
+    480
+  ],
+  "pattern_size": [
+    6,
+    4
+  ],
+  "square_size_mm": 20.0,
+  "images_used": [
+    "calib_1.jpg",
+    "calib_10.jpg",
+    "calib_11.jpg",
+    "calib_13.jpg",
+    "calib_14.jpg",
+    "calib_15.jpg",
+    "calib_16.jpg",
+    "calib_17.jpg",
+    "calib_18.jpg",
+    "calib_19.jpg",
+    "calib_2.jpg",
+    "calib_20.jpg",
+    "calib_21.jpg",
+    "calib_22.jpg",
+    "calib_23.jpg",
+    "calib_24.jpg",
+    "calib_25.jpg",
+    "calib_26.jpg",
+    "calib_27.jpg",
+    "calib_28.jpg",
+    "calib_29.jpg",
+    "calib_31.jpg",
+    "calib_32.jpg",
+    "calib_33.jpg",
+    "calib_35.jpg",
+    "calib_36.jpg",
+    "calib_37.jpg",
+    "calib_38.jpg",
+    "calib_4.jpg",
+    "calib_41.jpg",
+    "calib_42.jpg",
+    "calib_43.jpg",
+    "calib_44.jpg",
+    "calib_45.jpg",
+    "calib_46.jpg",
+    "calib_47.jpg",
+    "calib_48.jpg",
+    "calib_49.jpg",
+    "calib_5.jpg",
+    "calib_50.jpg",
+    "calib_6.jpg",
+    "calib_8.jpg",
+    "calib_9.jpg"
+  ],
+  "estimated_px_per_mm": 4.843047714233398,
+  "undistorted_sample": "data\\calibration\\undistorted_sample.png",
+  "notes": [
+    {
+      "file": "calib_1.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_10.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_11.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_12.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_13.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_14.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_15.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_16.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_17.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_18.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_19.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_2.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_20.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_21.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_22.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_23.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_24.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_25.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_26.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_27.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_28.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_29.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_3.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_30.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_31.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_32.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_33.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_34.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_35.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_36.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_37.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_38.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_39.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_4.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_40.jpg",
+      "status": "no_pattern"
+    },
+    {
+      "file": "calib_41.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_42.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_43.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_44.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_45.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_46.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_47.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_48.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_49.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_5.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_50.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_6.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_7.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_8.jpg",
+      "status": "ok"
+    },
+    {
+      "file": "calib_9.jpg",
+      "status": "ok"
+    }
+  ]
+}

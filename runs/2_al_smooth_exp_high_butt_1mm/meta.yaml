@@ -1,0 +1,45 @@
+run_id: 2_al_smooth_exp_high_butt_1mm
+timestamp_start: '2025-10-06T22:07:02+02:00'
+operator: Luke Heurlin
+condition_id: al_smooth_flat_exp_high_butt_1mm
+hardware:
+  camera_model: OpenMV Cam H7 R2
+  lens: UNKNOWN
+  resolution_px:
+  - 640
+  - 480
+  mount: fixed rig
+  distance_mm: 118.0
+  polariser: false
+imaging:
+  exposure_mode: manual
+  exposure: null
+  gain: '10'
+  iso: null
+  shutter_ms: '8'
+  white_balance: fixed
+lighting:
+  type: flat
+  notes: 30-45 deg, no diffuser
+workpiece:
+  material: aluminium
+  finish: smooth
+  joint: butt
+  gap_mm: 1.0
+calibration:
+  file: data/calibration/calibration_data.npz
+software:
+  params_file: config/params_default.yaml
+  host: DESKTOP-G982C27
+  platform: Windows-10-10.0.19045-SP0
+inputs:
+  gt_points_mm:
+    x1: -18.204
+    y1: 0.0
+    x2: -18.204
+    y2: 40.0
+gt_line:
+  a: 40.0
+  b: -0.0
+  c: 728.1600000000001
+  theta_deg: 90.0

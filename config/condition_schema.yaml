@@ -1,0 +1,14 @@
+tokens:
+  MAT: {ms: "mild steel", ss: "stainless steel", al: "aluminium"}
+  FIN: {matte: "matte", pol: "polished", br: "brushed"}
+  LIT: {diff: "diffuse", ang: "angled (dark-field)", bf: "bright-field", back: "backlight"}
+  JOINT: {butt: "butt", lap: "lap", fil: "fillet"}
+  GAP: {0mm: 0.0, 0p5mm: 0.5, 1mm: 1.0}
+rules:
+  order: [MAT, FIN, LIT, JOINT, GAP]
+  delimiter: "_"
+examples:
+  - ms_matte_diff_butt_1mm
+  - ss_pol_ang_butt_0p5mm
+#code to create a new run
+#python -m src.new_run ms_matte_diff_butt_1mm 

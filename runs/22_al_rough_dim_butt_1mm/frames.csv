@@ -1,0 +1,1 @@
+timestamp_iso,frame_idx,filename,detected,cx_px,cy_px,angle_deg,width_px,score,latency_ms,roi,params_hash,notes,gt_x1_mm,gt_y1_mm,gt_x2_mm,gt_y2_mm

@@ -1,0 +1,47 @@
+#command for new run 
+#python -m src.new_run ms_matte_diff_butt_1mm
+
+
+run_id: "20250901_103200_ms_matte_ang_butt_1mm"
+timestamp_start: "2025-09-01T10:32:00+02:00"
+operator: "Luke Heurlin"
+condition_id: "ms_matte_ang_butt_1mm"
+
+hardware:
+  camera_model: "OpenMV Cam H7 R2" #confirmed
+  lens: "UNKNOWN"
+  resolution_px: [640, 480]  #confirmed
+  mount: "fixed rig"
+  distance_mm: 300    #variable
+  polariser: false
+
+imaging:
+  exposure_mode: "manual"
+  exposure: null     # EV or vendor-specific
+  gain: null
+  iso: null
+  shutter_ms: null
+  white_balance: "fixed"
+
+lighting:
+  type: "angled"
+  notes: "30–45 deg, no diffuser"
+
+workpiece:
+  material: "mild steel"
+  finish: "matte"
+  joint: "butt"
+  gap_mm: 1.0
+  fixtures_notes: "flat, known height"
+
+calibration:
+  file: "data/calibration/calibration_data.npz"
+  pixel_to_mm_method: "planar homography"
+  checkerboard_size_mm: 25.0
+  reprojection_rms: null  # fill after cal
+
+pipeline:
+  params_file: "config/params_default.yaml"
+  version: "v0.1"
+
+notes: "Baseline angled lighting test. No disturbances."

@@ -1,0 +1,42 @@
+# Default parameters for seam tracking
+
+# Calibration
+undistort: true
+px_per_mm: 1.9368   #do this after calibration.
+
+# Geometry / orientation
+roi: null                        # [x,y,w,h] x=left, y=top, w=width, h=height; null=full frame
+expected_orientation: vertical   # or horizontal
+parallel_tol_deg: 10
+min_sep_px: 4                    # minimum expected separation between parallel lines
+max_sep_px: 80                   # maximum expected separation between lines
+
+# Preprocess, make edges consistent across matte vs shiny steel.
+clahe: true               # Contrast Limited Adaptive Histogram Equalization
+clahe_clip: 2.0           # higher = more contrast
+clahe_grid: 8
+blur: gauss               # gauss | bilat
+blur_ksize: 5
+bilateral_d: 7
+bilateral_sc: 50.0
+bilateral_ss: 50.0
+
+# Edges
+canny_auto: true
+canny_sigma: 0.33         # ignored if canny_auto=false
+canny_low: 50             # used if canny_auto=false
+canny_high: 150
+
+# Lines
+use_lsd: true             # use LSD first; fallback to Hough
+hough_rho: 1
+hough_theta_deg: 1.0
+hough_thresh: 50
+hough_min_len: 40
+hough_max_gap: 10
+max_lines_considered: 80
+
+# Scoring weights
+contrast_weight: 1.0
+length_weight: 1.0
+sep_center_weight: 1.0
